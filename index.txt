@@ -1,2 +1,3 @@
 "Hello DevOps Lab, Well All good" 
 "Learning Git is fun" 
+"New feature added" 
